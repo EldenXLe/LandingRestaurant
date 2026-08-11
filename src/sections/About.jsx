@@ -4,16 +4,19 @@ export default function About() {
   const { about } = site;
 
   return (
-    <section className="mx-auto max-w-6xl px-4 py-16">
+    <section id="sobre" className="mx-auto max-w-6xl px-4 py-20">
       <div className="grid gap-10 md:grid-cols-2 md:items-center">
         <div>
-          <h2 className="text-3xl font-bold md:text-4xl">{about.title}</h2>
-          <p className="mt-4 text-white/70 leading-relaxed">{about.text}</p>
+          <span className="mb-3 block font-display text-sm italic text-gold-400">
+            Nossa história
+          </span>
+          <h2 className="font-display text-3xl font-semibold md:text-4xl">{about.title}</h2>
+          <p className="mt-4 leading-relaxed text-white/70">{about.text}</p>
 
           <ul className="mt-6 space-y-3">
             {about.bullets.map((b) => (
               <li key={b} className="flex items-center gap-3 text-white/80">
-                <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-white/10">
+                <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-gold-500/15 text-gold-400">
                   ✓
                 </span>
                 <span>{b}</span>

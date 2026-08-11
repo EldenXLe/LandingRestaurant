@@ -1,3 +1,4 @@
+import Header from "./sections/Header";
 import Hero from "./sections/Hero";
 import About from "./sections/About";
 import Highlights from "./sections/Highlights";
@@ -9,7 +10,8 @@ import Footer from "./sections/Footer";
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-neutral-950 text-neutral-100">
+    <div className="min-h-screen bg-stone-950 font-sans text-stone-100">
+      <Header />
       <Hero />
       <About />
       <Highlights />

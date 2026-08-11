@@ -2,7 +2,7 @@ export const site = {
   brand: {
     name: "La cucina di Rodrigues",
     tagline: "O melhor sabor da cidade em cada prato 🍽️",
-    badge: "🍽️ Delivery • Reserva • Retirada",
+    badge: "🍽️ Delivery • Retirada",
   },
 
   contact: {
@@ -10,7 +10,7 @@ export const site = {
     address: "Rua Treze de Maio • Centro, 123",
     hours: "Seg–Dom • 18h às 23h",
     instagram: "@seurestaurante",
-    mapsQuery: "Rua Treze de Maio, socorro", // usado para link do Google Maps
+    mapsQuery: "Rua Treze de Maio, Socorro", // usado para link do Google Maps
     mapsEmbedUrl:
     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3683.645191034781!2d-46.528578200000005!3d-22.592369899999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c93f9b8499c8bb%3A0x63b74a4417322e7b!2sR.%20Treze%20de%20Maio%2C%20Socorro%20-%20SP%2C%2013960-000!5e0!3m2!1spt-BR!2sbr!4v1771545188596!5m2!1spt-BR!2sbr",
 
@@ -64,10 +64,10 @@ export const site = {
   ],
 
   benefits: [
-    { title: "⭐ Avaliação 5 estrelas", desc: "Clientes satisfeitos todos os dias." },
-    { title: "🚚 Entrega rápida", desc: "Agilidade para você comer bem sem esperar." },
-    { title: "💳 PIX e cartão", desc: "Pagamento fácil e sem complicação." },
-    { title: "🧾 Ingredientes frescos", desc: "Qualidade que dá pra sentir no sabor." },
+    { icon: "⭐", title: "Avaliação 5 estrelas", desc: "Clientes satisfeitos todos os dias." },
+    { icon: "🚚", title: "Entrega rápida", desc: "Agilidade para você comer bem sem esperar." },
+    { icon: "💳", title: "PIX e cartão", desc: "Pagamento fácil e sem complicação." },
+    { icon: "🧾", title: "Ingredientes frescos", desc: "Qualidade que dá pra sentir no sabor." },
   ],
 
   gallery: [

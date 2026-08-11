@@ -9,8 +9,8 @@ export default function Contact() {
       <div className="grid gap-6 lg:grid-cols-2">
         {/* CTA final */}
         <div className="rounded-3xl border border-white/10 bg-white/5 p-6 md:p-10">
-          <h2 className="text-3xl font-bold md:text-4xl">Está com fome?</h2>
-          <p className="mt-3 text-white/70 leading-relaxed">
+          <h2 className="font-display text-3xl font-semibold md:text-4xl">Está com fome?</h2>
+          <p className="mt-3 leading-relaxed text-white/70">
             Peça agora pelo WhatsApp e receba no conforto da sua casa.
           </p>
 
@@ -25,7 +25,7 @@ export default function Contact() {
             </a>
 
             <a
-              className="rounded-xl border border-white/15 bg-white/5 px-5 py-3 font-semibold hover:bg-white/10"
+              className="rounded-xl border border-gold-500/30 bg-gold-500/5 px-5 py-3 font-semibold text-gold-400 hover:bg-gold-500/10"
               href={buildMapsLink(contact.mapsQuery)}
               target="_blank"
               rel="noreferrer"
