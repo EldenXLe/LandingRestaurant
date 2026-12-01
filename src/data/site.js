@@ -31,7 +31,7 @@ export const site = {
       price: "R$ 29,90",
       whatsappText: "Olá! Quero pedir um Macarrão ao molho especial.",
       image:
-        "https://plus.unsplash.com/premium_photo-1664478288635-b9703a502393?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?q=80&w=880&auto=format&fit=crop",
       tag: "Mais pedido",
     },
     {
